@@ -1,0 +1,9 @@
+{
+  "system": "sensory",
+  "title": "Special Sensory System (Ocular Globe/Retina, Outer/Middle/Inner Ear, Olfactory & Gustatory)",
+  "memberRepos": [
+    "anatomyAtlas-sense-chemical",
+    "anatomyAtlas-sense-ear",
+    "anatomyAtlas-sense-eye"
+  ]
+}
